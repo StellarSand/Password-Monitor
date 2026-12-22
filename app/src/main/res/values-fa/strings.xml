@@ -1,0 +1,128 @@
+<!--
+  ~     Copyright (C) 2024-present StellarSand
+  ~
+  ~     This program is free software: you can redistribute it and/or modify
+  ~     it under the terms of the GNU General Public License as published by
+  ~     the Free Software Foundation, either version 3 of the License, or
+  ~     (at your option) any later version.
+  ~
+  ~     This program is distributed in the hope that it will be useful,
+  ~     but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~     GNU General Public License for more details.
+  ~
+  ~     You should have received a copy of the GNU General Public License
+  ~     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<resources>
+
+    <!--
+    Ensure proper encoding of characters when translating to other languages.
+    example: ä as \u00E4, é as \u00E9 etc.
+    -->
+
+    <string name="app_version">نسخه</string>
+
+    <!--Bottom nav view-->
+    <string name="scan">اسکن</string>
+    <string name="settings">تنظیمات</string>
+
+    <!--#########################################################################################-->
+
+    <!--Scan fragment-->
+    <string name="scan_your_password">گذرواژهٔ خود را اسکن کنید</string>
+    <string name="check">بررسی</string>
+    <string name="details">جزئیات</string>
+    <string name="copy">کپی</string>
+    <string name="share">اشتراک‌گذاری</string>
+    <string name="export">خروجی گرفتن</string>
+    <string name="password">گذرواژه</string>
+    <string name="found_in_breach">در نشت داده پیدا شد</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="times_found">تعداد دفعات یافت‌شدن</string>
+    <string name="suggestion">پیشنهاد</string>
+    <string name="breached_suggestion">این گذرواژه در یک نشت داده به خطر افتاده و هرگز نباید استفاده شود.\nاگر هر جایی از آن استفاده کرده‌اید، فوراً آن را تغییر دهید.</string>
+    <string name="not_breached_suggestion">گذرواژهٔ شما در نشت داده‌ها پیدا نشد.\nاین لزوماً به این معنا نیست که گذرواژهٔ امنی است.</string>
+    <string name="passwords_stays_private">گذرواژهٔ شما محرمانه می‌ماند و هرگز با هیچ‌کس به اشتراک گذاشته نمی‌شود.
+        \nکنجکاوید چطور این کار انجام می‌شود؟</string>
+    <string name="tap_here">برای توضیح کامل اینجا ضربه بزنید.</string>
+
+    <!--#########################################################################################-->
+
+    <!--Multi password activity-->
+    <string name="scanning_passwords">در حال اسکن %1$s گذرواژه</string>
+    <string name="back">بازگشت</string>
+    <string name="view">مشاهده</string>
+    <string name="sort">مرتب‌سازی</string>
+
+    <!--#########################################################################################-->
+
+    <!--Settings fragment-->
+    <string name="appearance">ظاهر</string>
+    <string name="theme">پوسته</string>
+    <string name="material_you">Material You\n(نیازمند راه‌اندازی مجدد برنامه)</string>
+    <string name="privacy">حریم خصوصی</string>
+    <string name="clear_copied_items_after">پاک کردن موارد کپی‌شده پس از</string>
+    <string name="time_15_sec">۱۵ ثانیه</string>
+    <string name="time_30_sec">۳۰ ثانیه</string>
+    <string name="time_45_sec">۴۵ ثانیه</string>
+    <string name="time_1_min">۱ دقیقه</string>
+    <string name="time_2_mins">۲ دقیقه</string>
+    <string name="time_5_mins">۵ دقیقه</string>
+    <string name="block_screenshots">مسدود کردن اسکرین‌شات در برنامه</string>
+    <string name="incognito_keyboard">صفحه‌کلید ناشناس</string>
+    <string name="about">درباره</string>
+    <string name="privacy_policy">سیاست حریم خصوصی</string>
+    <string name="report_issue">گزارش مشکل</string>
+    <string name="support">پشتیبانی</string>
+    <string name="third_party_licenses">مجوزهای شخص ثالث</string>
+    <string name="view_on_github">مشاهده در GitHub</string>
+
+    <!--#########################################################################################-->
+
+    <!--Bottom sheet-->
+    <string name="cancel">لغو</string>
+    <string name="dismiss">بستن</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="not_now">الان نه</string>
+    <string name="done">انجام شد</string>
+    <string name="proceed">ادامه</string>
+
+    <!--Developer verification warning-->
+    <string name="dev_verf_warn_desc">گوگل اعلام کرده است که از سال ۲۰۲۶/۲۰۲۷، همهٔ برنامه‌های روی دستگاه‌های Android تأییدشده نیاز دارند که توسعه‌دهندگان اطلاعات هویتی شخصی خود را مستقیماً به گوگل ارسال کنند.
+        \n
+        \nاز آنجا که توسعه‌دهندگان این برنامه با این الزام موافق نیستند، ممکن است این برنامه <b>پس از آن زمان</b> دیگر روی دستگاه‌های Android تأییدشده کار نکند.</string>
+    <string name="solutions">راه‌حل‌ها</string>
+    <string name="do_not_show_again">دیگر نشان نده</string>
+
+    <!--No Network/Internet-->
+    <string name="error_occurred_title">خطایی رخ داد</string>
+    <string name="no_network_title">شبکه/اینترنت ندارید</string>
+    <string name="no_network_desc">به Wi-Fi یا دادهٔ همراه متصل شوید و دوباره تلاش کنید.
+        اگر از قبل متصل هستید، مطمئن شوید که اتصال اینترنت برقرار است.</string>
+
+    <!--Scan multiple passwords-->
+    <string name="scan_multi_pwds">اسکن چندین گذرواژه</string>
+    <string name="add">افزودن</string>
+    <string name="select_file">انتخاب فایل</string>
+
+    <!--Add multiple passwords-->
+    <string name="add_multi_pwds">افزودن چندین گذرواژه</string>
+
+    <!--Theme-->
+    <string name="follow_system">پیروی از سیستم</string>
+    <string name="light">روشن</string>
+    <string name="dark">تیره</string>
+
+    <!--#########################################################################################-->
+
+    <!--Snackbars-->
+    <string name="export_success">با موفقیت خروجی گرفته شد</string>
+    <string name="export_fail">خروجی گرفتن ناموفق بود</string>
+    <string name="no_browsers">هیچ مرورگری روی این دستگاه نصب نیست</string>
+    <string name="copied_to_clipboard">در کلیپ‌بورد کپی شد</string>
+    <string name="something_went_wrong">مشکلی پیش آمد</string>
+
+</resources>
